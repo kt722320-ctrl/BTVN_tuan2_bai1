@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">BTVN_tuan2_bai1</string>
+    <string name="d_li_u_b_n_nh_p_kh_ng_h_p_l">Dữ liệu bạn nhập không hợp lệ</string>
+    <string name="th_c_h_nh_02">Thực hành 02</string>
+    <string name="nh_p_v_o_s_l_ng">Nhập vào số lượng</string>
+    <string name="t_o">Tạo</string>
+    <string name="danh_s_ch_k_t_qu">Danh sách kết quả</string>
+</resources>
